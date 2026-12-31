@@ -8,7 +8,7 @@ title: ""
  
 #### Instructor | [Tad Dallas](https://taddallas.github.io)  
 #### Location   |   Coker Life Sciences 202
-#### Times      |  T & TH 10:05am - 11:20am     
+#### Times      |  T & TH 11:40am - 12:55am     
 #### Drop-in hours |  Th from 1:00pm - 3:000pm  
 
 ---
@@ -47,13 +47,3 @@ There is no required textbook for this course. We will read primary literature a
 This website was inspired by Carl Boetigger's [ESPM 157 course at UC Berkeley](https://espm-157.carlboettiger.info/). Without his willingness to keep his course materials open access, and without the open source tools to build the website, this course would have to be created from scratch. The content would surely have suffered. 
 
 
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZP9LD1Z55D"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZP9LD1Z55D');
-</script>
